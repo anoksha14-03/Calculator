@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+    <div>
+        <h1>Calculator</h1>
+        <input type="number" id="v1" placeholder="Enter value" required>
+        <input type="number" id="v2" placeholder="Enter value" required>
+         
+        <br><br>
+
+        <button type="button" id="add" onclick="add()">+</button>
+        <button type="button" id="sub" onclick="diff()">-</button>
+        <button type="button" id="mul" onclick="prod()">*</button>
+        <button type="button" id="div" onclick="div()">/</button>
+        <button type="button" id="del" onclick="reset()">clear</button>
+        
+        <h3 id="result"></h3>
+    </div>
+    <script>
+        let r=0;
+        const rs = document.getElementById("result");
+        const input1 = document.getElementById("v1");
+        const input2 = document.getElementById("v2");
+         const add = () =>{
+            let a = Number(input1.value);
+            let b=Number(input2.value);
+            r=a+b;
+            rs.textContent=r;
+        }
+        const diff = () =>{
+            let a = Number(input1.value);
+            let b=Number(input2.value);
+            r=a-b;
+            rs.textContent=r;
+        }
+        const prod = () =>{
+            let a = Number(input1.value);
+            let b=Number(input2.value);
+            r=a*b;
+            rs.textContent=r;
+        }
+        const div = () =>{
+            let a = Number(input1.value);
+            let b=Number(input2.value);
+            r=a/b;
+            rs.textContent=r;
+        }
+        const reset = () =>{
+            
+            r=0;
+            rs.textContent=r;
+        }
+    </script>
+</body>
+</html>
